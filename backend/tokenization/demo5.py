@@ -11,3 +11,7 @@ for v in corpus.values():
 
 for [k, v] in corpus.items():
     print(k, v)
+
+
+
+    
